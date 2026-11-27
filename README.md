@@ -13,8 +13,10 @@ Recommend Kubernetes CPU and memory requests and limits from usage samples with 
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-k8s-resource-advisor
+pip install "git+https://github.com/Trysac/u284-k8s-resource-advisor"
 ```
 
 Runtime code uses only the Python standard library.
